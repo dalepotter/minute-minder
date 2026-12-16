@@ -20,6 +20,8 @@ A responsive countdown timer with:
 
 ## 💻 Usage
 
+Requires Node.js 24.15 or later. With [nvm](https://github.com/nvm-sh/nvm), run `nvm use` in the project folder to switch to the version in `.nvmrc`.
+
 1. Clone the repo:
    ```bash
    git clone git@github.com:dalepotter/minute-minder.git
@@ -68,6 +70,7 @@ minute-minder/
 │       ├── deploy.yml       # GitHub Actions workflow to auto-deploy to GitHub Pages
 │       └── test.yml         # GitHub Actions workflow to run tests
 ├── .gitignore
+├── .nvmrc                   # Node.js version for nvm and CI
 ├── dist/                    # Compiled static files
 ├── src/
 │   ├── index.js             # Main entry point and app initialisation

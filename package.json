@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "A distraction-free timer for work sprints and breaks. Alerts with sound, and works in the background.",
   "type": "module",
+  "engines": {
+    "node": ">=24.15"
+  },
   "scripts": {
     "start": "webpack serve --open --mode development",
     "build": "webpack --mode production",
