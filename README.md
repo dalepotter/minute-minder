@@ -1,6 +1,6 @@
 # Minute Minder: A Browser-based Countdown Timer
 
-[![Deploy to GitHub Pages](https://github.com/dalepotter/minute-minder/actions/workflows/deploy.yml/badge.svg)](https://github.com/dalepotter/minute-minder/actions/workflows/deploy.yml)
+[![CI](https://github.com/dalepotter/minute-minder/actions/workflows/ci.yml/badge.svg)](https://github.com/dalepotter/minute-minder/actions/workflows/ci.yml)
 [🚀 Live Demo](https://dalepotter.github.io/minute-minder/)
 
 A distraction-free timer for work sprints and breaks. Alerts with sound, and works in the background.
@@ -61,14 +61,15 @@ npm run test:run
    ```
    This compiles and outputs static files to the dist/ directory, ready for deployment (e.g., GitHub Pages).
 
+Pushes to `main` are deployed to GitHub Pages automatically by the CI workflow, but only once the tests and build have passed.
+
 ## 📁 Project Structure
 
 ```bash
 minute-minder/
 ├── .github/
 │   └── workflows/
-│       ├── deploy.yml       # GitHub Actions workflow to auto-deploy to GitHub Pages
-│       └── test.yml         # GitHub Actions workflow to run tests
+│       └── ci.yml           # GitHub Actions workflow to run tests, then deploy main to GitHub Pages
 ├── .gitignore
 ├── .nvmrc                   # Node.js version for nvm and CI
 ├── dist/                    # Compiled static files
