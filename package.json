@@ -1,6 +1,7 @@
 {
   "name": "minute-minder",
   "version": "1.0.0",
+  "private": true,
   "description": "A distraction-free timer for work sprints and breaks. Alerts with sound, and works in the background.",
   "type": "module",
   "engines": {
