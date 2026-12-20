@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi, afterEach } from 'vitest'
 
 // Mock the CSS import
-vi.mock('../src/style.css', () => ({}))
+vi.mock('../../src/style.css', () => ({}))
 
 // Mock AudioContext
 const mockAudioContext = {
@@ -61,7 +61,7 @@ describe('Minute Minder Timer Application Integration', () => {
     vi.useFakeTimers()
 
     // Import module after DOM is ready
-    await import('../src/index.js')
+    await import('../../src/index.js')
   })
 
   afterEach(() => {
