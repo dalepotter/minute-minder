@@ -1,8 +1,5 @@
 import { beforeEach, describe, expect, it, vi, afterEach } from 'vitest'
 
-// Mock the CSS import
-vi.mock('../../src/style.css', () => ({}))
-
 // Mock AudioContext
 const mockAudioContext = {
   createOscillator: vi.fn(() => ({

@@ -1,8 +1,5 @@
 import { beforeEach, describe, expect, it, vi, afterEach } from 'vitest'
 
-// Mock the CSS import
-vi.mock('../../src/style.css', () => ({}))
-
 // Mock all the module dependencies
 vi.mock('../../src/modules/TimerState.js')
 vi.mock('../../src/modules/UIController.js')
