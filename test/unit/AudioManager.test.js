@@ -27,8 +27,8 @@ describe('AudioManager', () => {
 
   beforeEach(() => {
     // Mock global AudioContext
-    global.AudioContext = vi.fn(() => mockAudioContext)
-    global.webkitAudioContext = vi.fn(() => mockAudioContext)
+    global.AudioContext = vi.fn(function () { return mockAudioContext })
+    global.webkitAudioContext = vi.fn(function () { return mockAudioContext })
 
     audioManager = new AudioManager()
     vi.clearAllMocks()
@@ -72,7 +72,7 @@ describe('AudioManager', () => {
     })
 
     it('should handle initialisation errors gracefully', () => {
-      global.AudioContext = vi.fn(() => { throw new Error('AudioContext failed') })
+      global.AudioContext = vi.fn(function () { throw new Error('AudioContext failed') })
 
       const consoleSpy = vi.spyOn(console, 'warn').mockImplementation(() => {})
       audioManager.initialise()

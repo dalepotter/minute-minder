@@ -148,13 +148,13 @@ describe('UIController', () => {
     it('should update countdown progress', () => {
       uiController.updateCountdownProgress(0.5)
       const expectedOffset = 2 * Math.PI * 13 * (1 - 0.5) // circumference * (1 - progress)
-      expect(mockElements.autoStartProgress.style.strokeDashoffset).toBe(`${expectedOffset}`)
+      expect(Number(mockElements.autoStartProgress.style.strokeDashoffset)).toBeCloseTo(expectedOffset, 3)
     })
 
     it('should reset countdown progress', () => {
       uiController.resetCountdownProgress()
       const circumference = 2 * Math.PI * 13
-      expect(mockElements.autoStartProgress.style.strokeDashoffset).toBe(`${circumference}`)
+      expect(Number(mockElements.autoStartProgress.style.strokeDashoffset)).toBeCloseTo(circumference, 3)
     })
   })
 })

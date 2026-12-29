@@ -42,10 +42,10 @@ describe('MinuteTimer Integration', () => {
     }
 
     // Mock the constructors
-    TimerState.mockImplementation(() => mockState)
-    UIController.mockImplementation(() => mockUI)
-    AudioManager.mockImplementation(() => mockAudio)
-    KeyboardHandler.mockImplementation(() => mockKeyboard)
+    TimerState.mockImplementation(function () { return mockState })
+    UIController.mockImplementation(function () { return mockUI })
+    AudioManager.mockImplementation(function () { return mockAudio })
+    KeyboardHandler.mockImplementation(function () { return mockKeyboard })
 
     minuteTimer = new MinuteTimer()
   })

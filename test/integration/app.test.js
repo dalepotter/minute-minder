@@ -24,12 +24,12 @@ const mockAudioContext = {
 // Mock DOM and browser APIs
 Object.defineProperty(global, 'AudioContext', {
   writable: true,
-  value: vi.fn(() => mockAudioContext)
+  value: vi.fn(function () { return mockAudioContext })
 })
 
 Object.defineProperty(global, 'webkitAudioContext', {
   writable: true,
-  value: vi.fn(() => mockAudioContext)
+  value: vi.fn(function () { return mockAudioContext })
 })
 
 describe('Minute Minder Timer Application Integration', () => {
